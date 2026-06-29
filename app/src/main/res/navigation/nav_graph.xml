@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/inicioFragment">
+
+    <fragment
+        android:id="@+id/inicioFragment"
+        android:name="com.example.vrzone.view.fragment.InicioFragment"
+        android:label="@string/menu_inicio"
+        tools:layout="@layout/fragment_inicio" />
+
+    <fragment
+        android:id="@+id/reservasFragment"
+        android:name="com.example.vrzone.view.fragment.ReservasFragment"
+        android:label="@string/menu_reservas"
+        tools:layout="@layout/fragment_reservas">
+        <action
+            android:id="@+id/action_reservas_a_nueva"
+            app:destination="@id/nuevaReservaFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_reservas_a_detalle"
+            app:destination="@id/detalleReservaFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detalleReservaFragment"
+        android:name="com.example.vrzone.view.fragment.DetalleReservaFragment"
+        android:label="Detalle de la reserva"
+        tools:layout="@layout/fragment_detalle_reserva" />
+
+    <fragment
+        android:id="@+id/nuevaReservaFragment"
+        android:name="com.example.vrzone.view.fragment.NuevaReservaFragment"
+        android:label="Nueva Reserva"
+        tools:layout="@layout/fragment_nueva_reserva" />
+
+    <fragment
+        android:id="@+id/clientesFragment"
+        android:name="com.example.vrzone.view.fragment.ClientesFragment"
+        android:label="@string/menu_clientes"
+        tools:layout="@layout/fragment_clientes">
+        <action
+            android:id="@+id/action_clientes_a_nuevo"
+            app:destination="@id/nuevoClienteFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nuevoClienteFragment"
+        android:name="com.example.vrzone.view.fragment.NuevoClienteFragment"
+        android:label="Nuevo Cliente"
+        tools:layout="@layout/fragment_nuevo_cliente" />
+
+    <fragment
+        android:id="@+id/experienciasFragment"
+        android:name="com.example.vrzone.view.fragment.ExperienciasFragment"
+        android:label="@string/menu_experiencias"
+        tools:layout="@layout/fragment_lista" />
+
+    <fragment
+        android:id="@+id/estacionesFragment"
+        android:name="com.example.vrzone.view.fragment.EstacionesFragment"
+        android:label="@string/menu_estaciones"
+        tools:layout="@layout/fragment_lista" />
+
+    <fragment
+        android:id="@+id/reportesFragment"
+        android:name="com.example.vrzone.view.fragment.ReportesFragment"
+        android:label="@string/menu_reportes"
+        tools:layout="@layout/fragment_reportes" />
+
+</navigation>

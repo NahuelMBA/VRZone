@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/inicioFragment"
+            android:title="@string/menu_inicio" />
+        <item
+            android:id="@+id/reservasFragment"
+            android:title="@string/menu_reservas" />
+        <item
+            android:id="@+id/clientesFragment"
+            android:title="@string/menu_clientes" />
+        <item
+            android:id="@+id/experienciasFragment"
+            android:title="@string/menu_experiencias" />
+        <item
+            android:id="@+id/estacionesFragment"
+            android:title="@string/menu_estaciones" />
+        <item
+            android:id="@+id/reportesFragment"
+            android:title="@string/menu_reportes" />
+    </group>
+    <item
+        android:id="@+id/nav_cerrar_sesion"
+        android:title="@string/menu_cerrar_sesion" />
+</menu>

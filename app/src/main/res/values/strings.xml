@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">VRZone</string>
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_reservas">Reservas</string>
+    <string name="menu_clientes">Clientes</string>
+    <string name="menu_experiencias">Experiencias</string>
+    <string name="menu_estaciones">Estaciones</string>
+    <string name="menu_reportes">Reportes</string>
+    <string name="menu_cerrar_sesion">Cerrar sesión</string>
+</resources>

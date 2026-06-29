@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="vr_bg">#0A0B0E</color>
+    <color name="vr_surface">#14161B</color>
+    <color name="vr_surface2">#1B1E25</color>
+    <color name="vr_border">#262A33</color>
+    <color name="vr_text">#E8EAED</color>
+    <color name="vr_text_secondary">#8A9099</color>
+    <color name="vr_accent">#2DD4BF</color>
+    <color name="vr_accent_dark">#22A797</color>
+    <color name="vr_success">#3FB950</color>
+    <color name="vr_danger">#F85149</color>
+
+    <!-- alias usados en layouts -->
+    <color name="vr_primary">#2DD4BF</color>
+    <color name="vr_dark">#0A0B0E</color>
+    <color name="vr_gris">#0A0B0E</color>
+</resources>

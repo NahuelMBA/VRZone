@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vr_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            style="@style/VR.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cliente"
+            android:layout_marginBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/spCliente"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            style="@style/VR.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Experiencia"
+            android:layout_marginBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/spExperiencia"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            style="@style/VR.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Estación"
+            android:layout_marginBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/spEstacion"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etFecha"
+            style="@style/VR.Input"
+            android:layout_width="match_parent"
+            android:hint="Tocá para elegir la fecha"
+            android:focusable="false"
+            android:clickable="true"
+            android:layout_marginBottom="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerTurnos"
+            style="@style/VR.Button"
+            android:layout_width="match_parent"
+            android:text="Ver turnos disponibles"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            style="@style/VR.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Turno (1 hora)"
+            android:layout_marginBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/spTurno"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            style="@style/VR.Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jugadores"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etJugadores"
+            style="@style/VR.Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="80dp"
+            android:gravity="top"
+            android:hint="Nombres de todos los que van a jugar"
+            android:inputType="textMultiLine|textCapWords"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_marginBottom="24dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReservar"
+            style="@style/VR.Button"
+            android:layout_width="match_parent"
+            android:text="Reservar" />
+
+    </LinearLayout>
+
+</ScrollView>
